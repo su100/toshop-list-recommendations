@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "notice": "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": {
     "대파": [
@@ -1387,16 +1387,16 @@
     ],
     "크리스마스": [
       {
-        "title": "NEW 산타 슬리퍼, 레드, 1개",
-        "image": "https://img4c.coupangcdn.com/image/affiliate/banner/60c5d8190099f2b7b404bcea48677154@2x.jpg",
-        "link": "https://link.coupang.com/a/iCxMzboEeq",
+        "title": "디오디프 크리스마스 장식 전구 앵두 줄 조명 3m, 1개, 산타모자",
+        "image": "https://image4.coupangcdn.com/image/affiliate/banner/e9091922ef826fbc9a0102bce23a3919@2x.jpg",
+        "link": "https://link.coupang.com/a/i70LV6lI04",
         "imageWidth": 120,
         "imageHeight": 240
       },
       {
         "title": "트윙클 크리스마스 미니 트리 풀세트 눈꽃 장식세트, 레드",
-        "image": "https://image12.coupangcdn.com/image/affiliate/banner/8e525f3a52055f89fe607e2979fc1f1b@2x.jpg",
-        "link": "https://link.coupang.com/a/iCxOl1eyUS",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/8e525f3a52055f89fe607e2979fc1f1b@2x.jpg",
+        "link": "https://link.coupang.com/a/i70PdAYR3s",
         "imageWidth": 120,
         "imageHeight": 240
       }
@@ -2108,6 +2108,520 @@
         "title": "AGK NORDIC 바디버디 경추베개, 1개, 블루",
         "image": "https://image10.coupangcdn.com/image/affiliate/banner/6bb5e48ce20effc320e3970360e8ddf5@2x.jpg",
         "link": "https://link.coupang.com/a/i6qFTcjwlg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "소 생갈비": [
+      {
+        "title": "미국산 소갈비살 리테일팩(원육) (냉장), 0.8kg, 1개",
+        "image": "https://img4a.coupangcdn.com/image/affiliate/banner/6a5cfa7a55b5bbf2ed948ee041ab6c48@2x.jpg",
+        "link": "https://link.coupang.com/a/i70fsg6HXo",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "[담우원] 소고기 찜갈비용 왕갈비 갈비찜 HACCP 인증 지방손질 촉촉담백한 청정우, 1박스, 1kg",
+        "image": "https://img5a.coupangcdn.com/image/affiliate/banner/4beaef933f0b6137d28ff259d46a3d21@2x.jpg",
+        "link": "https://link.coupang.com/a/i70hKVFXTE",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "쪽파": [
+      {
+        "title": "국내산 깐쪽파, 200g, 1개",
+        "image": "https://img5a.coupangcdn.com/image/affiliate/banner/12e415775d32d8ac2738f46e22877970@2x.jpg",
+        "link": "https://link.coupang.com/a/i71Mrg0Rps",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "국내산 흙쪽파, 500g, 1개",
+        "image": "https://image13.coupangcdn.com/image/affiliate/banner/0ce4c088d767263ca30e8a2b5a9ec171@2x.jpg",
+        "link": "https://link.coupang.com/a/i71NtXzkc0",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "토마토": [
+      {
+        "title": "곰곰 완숙 토마토, 1kg, 1개",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/6f01be4a2d4ebcda968c79880f6898ec@2x.jpg",
+        "link": "https://link.coupang.com/a/i71Ox4pmHQ",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "곰곰 완숙 토마토, 1개, 500g",
+        "image": "https://img2a.coupangcdn.com/image/affiliate/banner/bf4bbe3adca341a9965d64b8c710752e@2x.jpg",
+        "link": "https://link.coupang.com/a/i71PiUMHmK",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "토마토 주스": [
+      {
+        "title": "매일야채 고농축 토마토의 힘, 125ml, 24개",
+        "image": "https://img3c.coupangcdn.com/image/affiliate/banner/507ce93ec280d332c053512473bf5e42@2x.jpg",
+        "link": "https://link.coupang.com/a/i71RsVIiC4",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "아침에주스 유기가공식품인증 토마토주스, 900ml, 1개",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/3e7d3156a97216dc4b2c0732e467c962@2x.jpg",
+        "link": "https://link.coupang.com/a/i71RWSYDaD",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "토마토주스": [
+      {
+        "title": "매일야채 고농축 토마토의 힘, 125ml, 24개",
+        "image": "https://img3c.coupangcdn.com/image/affiliate/banner/507ce93ec280d332c053512473bf5e42@2x.jpg",
+        "link": "https://link.coupang.com/a/i71RsVIiC4",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "아침에주스 유기가공식품인증 토마토주스, 900ml, 1개",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/3e7d3156a97216dc4b2c0732e467c962@2x.jpg",
+        "link": "https://link.coupang.com/a/i71RWSYDaD",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "브리스케어": [
+      {
+        "title": "고바야시 깨물어먹는 브레스케어 피치 25개입, 2개, 30g",
+        "image": "https://image4.coupangcdn.com/image/affiliate/banner/58f1205c636ab54ea4f45b806b133ae5@2x.jpg",
+        "link": "https://link.coupang.com/a/i71But9hp6",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "고바야시 브레스케어 50알x2개 일본 구취제거제, 2개",
+        "image": "https://img3a.coupangcdn.com/image/affiliate/banner/38c49bcac5f7ec0c20926a95a3c28005@2x.jpg",
+        "link": "https://link.coupang.com/a/i71B4PYU56",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "수저": [
+      {
+        "title": "코멧 국산 스테인레스 성인 수저세트, 숟가락+젓가락, 2세트",
+        "image": "https://img4a.coupangcdn.com/image/affiliate/banner/42db070ae70153ca97e38dfe285f58bd@2x.jpg",
+        "link": "https://link.coupang.com/a/i71yqzpsDA",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "윌리브 국산 304스텐 수저세트, 스마트샤틴, 숟가락 + 젓가락, 4세트",
+        "image": "https://image5.coupangcdn.com/image/affiliate/banner/dc9c7d512271cc17ad06322baaa1db5f@2x.jpg",
+        "link": "https://link.coupang.com/a/i71zfWcc9I",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "커텐봉": [
+      {
+        "title": "코멧 25 mm 커튼봉 1개 + 고정브라켓 3개 세트, 화이트",
+        "image": "https://image15.coupangcdn.com/image/affiliate/banner/f92b6e24c5b6e697af89fae5c49052ae@2x.jpg",
+        "link": "https://link.coupang.com/a/i71DNZ7IIe",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "썬데코 25mm 커튼봉 뉴캡 + 조절 브라켓 세트, 연오크",
+        "image": "https://image1.coupangcdn.com/image/affiliate/banner/36ec5d252cd23908fe38d359594e3abe@2x.jpg",
+        "link": "https://link.coupang.com/a/i71FUhGeiq",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "마라탕": [
+      {
+        "title": "프로즌 원팩 마라탕 보통맛 (냉동), 450g, 2개",
+        "image": "https://img5a.coupangcdn.com/image/affiliate/banner/ac881d37060983bcdf3f72c17ff02a68@2x.jpg",
+        "link": "https://link.coupang.com/a/i71IgYjvBl",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "[쿡솜씨] 쓰촨마라탕 신선야채 밀키트, 560g, 1세트",
+        "image": "https://image3.coupangcdn.com/image/affiliate/banner/ca0219c7e19a85e986d7678ba7d213a6@2x.jpg",
+        "link": "https://link.coupang.com/a/i71JglWuXI",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "밥": [
+      {
+        "title": "오뚜기 흰밥, 210g, 12개",
+        "image": "https://img3c.coupangcdn.com/image/affiliate/banner/a48bef9d8b83da755a204e593b56be90@2x.jpg",
+        "link": "https://link.coupang.com/a/i71jhXkGKO",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "오뚜기 발아흑미 즉석잡곡밥, 210g, 12개",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/76221dd07e4c3a81d997c0f5824c710b@2x.jpg",
+        "link": "https://link.coupang.com/a/i71lWnhNVQ",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "빨래건조대": [
+      {
+        "title": "코멧 홈 간편한 접이식 빨래건조대, 화이트",
+        "image": "https://image12.coupangcdn.com/image/affiliate/banner/aab8b1f1ddc4287091f822b7eee59970@2x.jpg",
+        "link": "https://link.coupang.com/a/i71rc9idl6",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "한샘 메쉬형 양날개 플러스 건조대, 화이트",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/27abb90a2073e426496cff409996f0ec@2x.jpg",
+        "link": "https://link.coupang.com/a/i71tXaLNwy",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "정전기 방지 스프레이": [
+      {
+        "title": "하시 정전기 방지 스프레이, 1개, 500ml",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/a9aaba4b3b4e9dec8d6cc67baeaabb46@2x.jpg",
+        "link": "https://link.coupang.com/a/i7042E25xA",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "탐사 정전기 방지 스프레이 코튼향, 4개, 80ml",
+        "image": "https://image3.coupangcdn.com/image/affiliate/banner/c80ec122feee960eb57a041a7ab617cb@2x.jpg",
+        "link": "https://link.coupang.com/a/i7069t6AIC",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "기저귀": [
+      {
+        "title": "하기스 2025 네이처메이드 밴드형 기저귀 남여공용, 1단계, 66매",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/b69e268278e9228b8d9adc1dfb5e0f21@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Y1Yglgqa",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "하기스 크린베베 일자형 남여공용, 4단계, 64매",
+        "image": "https://img2a.coupangcdn.com/image/affiliate/banner/d383c279f7b7f8fcb4e87d5580f59799@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Y2H6haH6",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "다짐육": [
+      {
+        "title": "선진포크한돈 동물복지 뒷다리살 다짐육 (냉장), 500g, 1개",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/4b736f5c0f3b131e7e53bba3516c45f1@2x.jpg",
+        "link": "https://link.coupang.com/a/i7YZX6bpVQ",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "한돈 뒷다리살 다짐육 (냉장), 400g, 1개",
+        "image": "https://image12.coupangcdn.com/image/affiliate/banner/b2d954393fb8d40e76bfbf369b694a0d@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Y0KmUqXs",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "라면": [
+      {
+        "title": "신라면 120g, 10개",
+        "image": "https://image15.coupangcdn.com/image/affiliate/banner/469589789bfdd2f76af6d76d03c63864@2x.jpg",
+        "link": "https://link.coupang.com/a/i7YPdMOLoi",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "오뚜기 진라면 매운맛 120g, 5개",
+        "image": "https://image13.coupangcdn.com/image/affiliate/banner/478a1998e367431957fe7b9d06eda62b@2x.jpg",
+        "link": "https://link.coupang.com/a/i7YQA4ctHg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "만두": [
+      {
+        "title": "비비고 왕교자 (냉동), 1.05kg, 1개",
+        "image": "https://img3c.coupangcdn.com/image/affiliate/banner/1b9d286da86ed56560570202ea5c3e3b@2x.jpg",
+        "link": "https://link.coupang.com/a/i7YUJmifEi",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "비비고 김치왕교자 (냉동), 1.05kg, 1개",
+        "image": "https://img4a.coupangcdn.com/image/affiliate/banner/bb39227037ce00038c5bb954ad5a02c1@2x.jpg",
+        "link": "https://link.coupang.com/a/i7YXSaM8gm",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "스팸": [
+      {
+        "title": "스팸 클래식, 200g, 3개",
+        "image": "https://img1a.coupangcdn.com/image/affiliate/banner/7a1779d0af94e1e06400f79413a1f635@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Y7xEbgDQ",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "스팸 25% 라이트, 200g, 6개",
+        "image": "https://image14.coupangcdn.com/image/affiliate/banner/e1264e66178c05948b6b7b244936b853@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Y8nbeaJ2",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "씨리얼": [
+      {
+        "title": "오레오오즈 시리얼, 450g, 1개",
+        "image": "https://image7.coupangcdn.com/image/affiliate/banner/cca77a7803ba313eea93c112640e28bf@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Zblb37jU",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "콘푸로스트 라이트 시리얼, 530g, 1개",
+        "image": "https://image7.coupangcdn.com/image/affiliate/banner/2a50aa74403cd948bb88dc42aedb827b@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZcgkT4FM",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "치실": [
+      {
+        "title": "오랄비 왁스 치실 민트향, 50m, 1개입, 2개",
+        "image": "https://image8.coupangcdn.com/image/affiliate/banner/05004bc6d1dba6b0638577caec4198df@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZgbbiISG",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "닥터텅스 스마트 치실 케이스포함 (색상랜덤), 1개, 1개입, 27m",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/01e2644985ad9b063f824981b205ff72@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZiqIMDHE",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "캡슐커피": [
+      {
+        "title": "일리 네스프레소 호환캡슐 클라시코, 5.7g, 10개입, 2개",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/96c66b8f7be797c0f5daad0cd79f9061@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZkgoDtca",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "네스프레소 캡슐 커피, 5.3g, 10개입, 1개",
+        "image": "https://img5c.coupangcdn.com/image/affiliate/banner/8dead985b46fb2164f1a79c17ab9129c@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZlAmrapM",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "클렌징티슈": [
+      {
+        "title": "아리얼 스트레스 릴리빙 퓨어풀 클렌징 티슈, 80매입, 2개",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/4a74833fe979a8066b7835360a396a89@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZsTsdJqS",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "마녀공장 퓨어 클렌징 티슈, 80매입, 1개",
+        "image": "https://image15.coupangcdn.com/image/affiliate/banner/21f9b2c611668a995e78fb969b791bef@2x.jpg",
+        "link": "https://link.coupang.com/a/i7ZueIV1ci",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "햇반": [
+      {
+        "title": "햇반 백미밥, 210g, 6개",
+        "image": "https://img4c.coupangcdn.com/image/affiliate/banner/2b7115ebd746c33258b2396ea42bf5ef@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Zvgrw0SO",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "햇반 백미밥 작은 공기, 130g, 12개",
+        "image": "https://img4c.coupangcdn.com/image/affiliate/banner/ab9845794b48dd25c698d0b4123731e8@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Zv7cHWhw",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "히든올가": [
+      {
+        "title": "히든올가 1일1팩 뽑아쓰는 마스크팩 임산부 얼굴팩 수분진정 히아루론산 100매, 1개, 100개입",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/7ec24222bee92f3273f964918c3b8b9c@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Z7ow9OQ8",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "히든올가 1일1팩 프로젝트 마스크팩 4종 x 15p 세트, 60개입, 1개",
+        "image": "https://image7.coupangcdn.com/image/affiliate/banner/63f0c5d2eb8c6bcc5c863d8f99429fd0@2x.jpg",
+        "link": "https://link.coupang.com/a/i7Z81wJrNI",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "종이컵": [
+      {
+        "title": "코멧 종이컵 185ml, 300개입, 1개",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/691ddd9789991fecba0309c675c2c031@2x.jpg",
+        "link": "https://link.coupang.com/a/i70kyf7bLo",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "탐사 해달별 종이컵 185ml, 1개, 1000개입",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/c6919f18526ba06fb3b0fa16e21b092d@2x.jpg",
+        "link": "https://link.coupang.com/a/i70lnRIAp2",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "종이그릇": [
+      {
+        "title": "탐사 무인쇄 종이용기 380ml, 1개, 50개입",
+        "image": "https://image12.coupangcdn.com/image/affiliate/banner/9632e5c7a7f34e429d4bc4b79b46f748@2x.jpg",
+        "link": "https://link.coupang.com/a/i70po17Bvg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "제이팩토리 크라프트 일회용 직사각 종이접시 15.2 x 9.2 x 2.4 cm, 1개입, 50개",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/8404b239dab843dc02f5d24ce8e352de@2x.jpg",
+        "link": "https://link.coupang.com/a/i70nC8vWZo",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "충치예방": [
+      {
+        "title": "화이니카 치탄플러스 가루 잇몸질환 구강청정 충치예방 구취제거, 1개, 20g",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/86db0e5289aec67d555af702a4c31055@2x.jpg",
+        "link": "https://link.coupang.com/a/i70xmz1dCe",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "POC 프로폴리스 오랄클리어 찌꺼기 구강유산균 프로바이오틱스 가글, 600ml, 2개",
+        "image": "https://image9.coupangcdn.com/image/affiliate/banner/0c03d5f74c20fb0e7cee412603888987@2x.jpg",
+        "link": "https://link.coupang.com/a/i70x9yS7lQ",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "크리스마스 오르골": [
+      {
+        "title": "파티지엥 크리스마스 오르골 스노우볼 워터볼 장식 소품 선물, 03-A. 보틀오르골_트리",
+        "image": "https://image9.coupangcdn.com/image/affiliate/banner/533ed51398735b2642ece1ebfb6254a2@2x.jpg",
+        "link": "https://link.coupang.com/a/i70BhU4xR6",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "루시아이 크리스마스 스노우볼 오르골 LED 워터볼, 01.스노우볼 오르골_산타",
+        "image": "https://image7.coupangcdn.com/image/affiliate/banner/652e192962b36fc2d90f580ad75cdb12@2x.jpg",
+        "link": "https://link.coupang.com/a/i70DNU0pi0",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "크리스마스 무드등": [
+      {
+        "title": "레토 크리스마스 스노우볼 LED 무드등, 크리스마스트리",
+        "image": "https://img4a.coupangcdn.com/image/affiliate/banner/036779f4d2e0febd9a439744ace5c822@2x.jpg",
+        "link": "https://link.coupang.com/a/i70Fw4z0E0",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "LED 스노우볼 오르골 성탄 촛대 촛대장식 거실소품, 혼합색상",
+        "image": "https://image5.coupangcdn.com/image/affiliate/banner/27e08647416f570904a15debed98bbeb@2x.jpg",
+        "link": "https://link.coupang.com/a/i70GxhUBEW",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "크리스마스 트리": [
+      {
+        "title": "트윙클 크리스마스 미니 트리 풀세트 눈꽃 장식세트, 레드",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/8e525f3a52055f89fe607e2979fc1f1b@2x.jpg",
+        "link": "https://link.coupang.com/a/i70PdAYR3s",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "제스티퍼스 강아지 프리 포스트 & 프로바이오틱 츄 펌킨": [
+      {
+        "title": "제스티퍼스 강아지 프리 포스트 & 프로바이오틱 츄 펌킨 150g, 1개, 장건강/유산균, 50정",
+        "image": "https://image15.coupangcdn.com/image/affiliate/banner/9c82a206c8e5850da63684c42c2f5374@2x.jpg",
+        "link": "https://link.coupang.com/a/i70YNfnlEi",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "콧물전용 물티슈": [
+      {
+        "title": "닥터아토 콧물전용티슈 휴대용 20매 x5팩+심플리브리드 20매 x5팩, 1개, 20g",
+        "image": "https://static.coupangcdn.com/image/affiliate/banner/8350b22044589233319978f8dc76b679@2x.jpg",
+        "link": "https://link.coupang.com/a/i701RnuUrA",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "닥터아토 심플리 브리드 콧물 전용티슈 휴대형, 60g, 20매, 3개",
+        "image": "https://img2a.coupangcdn.com/image/affiliate/banner/bafa2eb6761cba22a68329c0bf84bfbc@2x.jpg",
+        "link": "https://link.coupang.com/a/i703oBU25A",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "위프 탈취제": [
+      {
+        "title": "[공식몰] WHIFF 위프 탈취제 화장실 집안 방 홀애비 실내 악취 냄새 탈취제 제거제 편백 오일 함유 300g, 300ml, 1개",
+        "image": "https://image1.coupangcdn.com/image/affiliate/banner/face0995fae22e3f4d46ff2d72b19b56@2x.jpg",
+        "link": "https://link.coupang.com/a/i709NrqupE",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "[공식몰] 위프 탈취제 WHIFF 침실 새집증후군 고체탈취제 초강력 냄새 제거 헤이즈 베이지, 1개, 300g",
+        "image": "https://image4.coupangcdn.com/image/affiliate/banner/2e301403a1b941aabcdeafe72bd7abd7@2x.jpg",
+        "link": "https://link.coupang.com/a/i71bdjZqoe",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "WHIFF": [
+      {
+        "title": "[공식몰] WHIFF 위프 탈취제 화장실 집안 방 홀애비 실내 악취 냄새 탈취제 제거제 편백 오일 함유 300g, 300ml, 1개",
+        "image": "https://image1.coupangcdn.com/image/affiliate/banner/face0995fae22e3f4d46ff2d72b19b56@2x.jpg",
+        "link": "https://link.coupang.com/a/i709NrqupE",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "[공식몰] 위프 탈취제 WHIFF 침실 새집증후군 고체탈취제 초강력 냄새 제거 헤이즈 베이지, 1개, 300g",
+        "image": "https://image4.coupangcdn.com/image/affiliate/banner/2e301403a1b941aabcdeafe72bd7abd7@2x.jpg",
+        "link": "https://link.coupang.com/a/i71bdjZqoe",
         "imageWidth": 120,
         "imageHeight": 240
       }
