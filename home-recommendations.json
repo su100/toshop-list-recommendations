@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-02",
+  "seasonalItems": [
+    {
+      "id": "christmas-prep-2026",
+      "name": "크리스마스 준비",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-25"
+    }
+  ]
+}

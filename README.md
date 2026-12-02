@@ -10,6 +10,36 @@ https://cdn.jsdelivr.net/gh/su100/toshop-list-recommendations@main/recommendatio
 
 jsDelivr CDN 이 전 세계 edge 에서 캐시. GitHub Pages 불필요.
 
+## 홈 계절 추천 관리
+
+홈의 `추천 항목`에서 사용자 이력과 무관하게 노출할 항목은 `home-recommendations.json`으로 관리한다. 상품 제휴 추천 데이터(`recommendations.json`)와는 별개다.
+
+- 파일: [`home-recommendations.json`](./home-recommendations.json)
+- 반영: GitHub에서 파일 편집 → commit → 앱이 최대 5분 안에 새 설정을 조회
+- 즉시 반영: 아래 URL을 브라우저에서 열어 CDN 캐시를 purge
+  ```
+  https://purge.jsdelivr.net/gh/su100/toshop-list-recommendations@main/home-recommendations.json
+  ```
+
+```jsonc
+{
+  "version": 1,
+  "updatedAt": "YYYY-MM-DD",
+  "seasonalItems": [
+    {
+      "id": "christmas-prep-2026", // 영문·숫자·하이픈을 권장하며 항목별로 고유해야 함
+      "name": "크리스마스 준비",      // 앱 버튼에 표시할 이름
+      "startsOn": "2026-12-01",       // 포함, 기기 로컬 날짜 기준
+      "endsOn": "2026-12-25"          // 포함
+    }
+  ]
+}
+```
+
+- 기간은 `YYYY-MM-DD`로 입력하며, 시작일이 종료일보다 늦으면 앱에서 해당 항목을 무시한다.
+- 여러 항목을 동시에 노출할 수 있다. 종료된 항목은 삭제하지 않아도 자동으로 숨겨지며, 다음 시즌에는 새 날짜로 수정하거나 새 항목을 추가한다.
+- 잘못된 형식·네트워크 오류가 나면 계절 추천만 숨긴다. 개인 추천과 목록 데이터에는 영향이 없다.
+
 ## 수정 흐름
 
 1. `recommendations.json` 편집
