@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "notice": "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": {
     "대파": [
@@ -2622,6 +2622,146 @@
         "title": "[공식몰] 위프 탈취제 WHIFF 침실 새집증후군 고체탈취제 초강력 냄새 제거 헤이즈 베이지, 1개, 300g",
         "image": "https://image4.coupangcdn.com/image/affiliate/banner/2e301403a1b941aabcdeafe72bd7abd7@2x.jpg",
         "link": "https://link.coupang.com/a/i71bdjZqoe",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "가브리살": [
+      {
+        "title": "삼형제고기 한돈 1등급 국내산 가브리살 구이용, 1개, 300g",
+        "link": "https://link.coupang.com/a/i9IW4GMJ8C",
+        "image": "https://img5a.coupangcdn.com/image/affiliate/banner/32af82a0b50553eabf13122f6c8528d4@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "동원 스페인산 가브리살 구이용 (냉동), 1kg, 1개",
+        "link": "https://link.coupang.com/a/i9IVN899r2",
+        "image": "https://image5.coupangcdn.com/image/affiliate/banner/29fa80397f706dd7707ae2e17424dc3e@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "정전기 방지 팔찌": [
+      {
+        "title": "루닌 정전기 방지 밴드 팔찌, 1개, 블랙",
+        "link": "https://link.coupang.com/a/i9IPIDVur6",
+        "image": "https://img4a.coupangcdn.com/image/affiliate/banner/413058c44c7579d45a428e649918b516@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "클럽유니 가죽 정전기 방지 팔찌 2P 세트",
+        "link": "https://link.coupang.com/a/i9IRRSBRPE",
+        "image": "https://image11.coupangcdn.com/image/affiliate/banner/1f451b460997ce5046578c5fb784addd@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "정전기 방지": [
+      {
+        "title": "정전기 방지 키홀더 CAR-K01, 블루, 2개",
+        "link": "https://link.coupang.com/a/i9IOkGbH88",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/1558b6cadb01f9f009a796df88b2de11@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "부케가르니 모이스처 바디워시 베이비파우더, 1L, 1개": [
+      {
+        "title": "부케가르니 모이스처 바디워시 베이비파우더, 1L, 1개",
+        "link": "https://link.coupang.com/a/jdZUx0NWX6",
+        "image": "https://image10.coupangcdn.com/image/affiliate/banner/feff091bf89dc5b6b40f4a1eee22e2b6@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "부케가르니 모이스처 바디워시 화이트머스크향, 1L, 1개": [
+      {
+        "title": "부케가르니 딥 퍼퓸 볼륨 바디워시 화이트머스크, 1L, 1개",
+        "link": "https://link.coupang.com/a/jdZV2AQmLk",
+        "image": "https://img5c.coupangcdn.com/image/affiliate/banner/7edb3ba55331a118a5996c54ecb39149@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "아데나루체 프리미엄 바디워시 로즈향": [
+      {
+        "title": "부케가르니 프레그런스드 바디워시 로즈가든, 520ml, 1개",
+        "link": "https://link.coupang.com/a/jdZXcqc4tw",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/5bd2201e0a2290d082fa5ca43cd88131@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "아브카 퍼퓸 바디워시 일랑일랑, 1L, 1개": [
+      {
+        "title": "아브카 퍼퓸 바디워시 일랑일랑, 1L, 1개",
+        "link": "https://link.coupang.com/a/jdZZtDEhzw",
+        "image": "https://img5c.coupangcdn.com/image/affiliate/banner/2e5364781236d17ce1918bb5a3f0aef8@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "오쿠 포트형 가열식 가습기 1.7L  올스텐 SUS316 통세척": [
+      {
+        "title": "오쿠 올스텐 가열식 가습기 1.7L SUS316 통세척 포트형 타이머12시간, OCP-HP170 화이트, 화이트",
+        "link": "https://link.coupang.com/a/jdZ0xRP5zg",
+        "image": "https://img2a.coupangcdn.com/image/affiliate/banner/eb3e4d37946c56569c98f03f4a867984@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "육수한알": [
+      {
+        "title": "곰곰 한알 육수 3g 70입, 210g, 1개",
+        "link": "https://link.coupang.com/a/jd0b1xXqa4",
+        "image": "https://img3a.coupangcdn.com/image/affiliate/banner/0d108f6b2b749a88eabac95485adef5a@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "해피바스 오리지널컬렉션 고보습 산양유 바디워시 바닐라 머스크향, 910g, 1개": [
+      {
+        "title": "해피바스 오리지널컬렉션 고보습 산양유 바디워시 바닐라 머스크향, 910g, 1개",
+        "link": "https://link.coupang.com/a/jd0c72k5Tg",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/4471111eae9c0e853d5bbb2c420436ae@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "해피바스 오리지널컬렉션 밀크 블랑쉬 고보습 산양유 약산성 바디워시, 910g, 1개": [
+      {
+        "title": "해피바스 오리지널컬렉션 밀크 블랑쉬 고보습 산양유 약산성 바디워시, 910g, 1개",
+        "link": "https://link.coupang.com/a/jd0euKwtNY",
+        "image": "https://img2c.coupangcdn.com/image/affiliate/banner/46d75216bdca58d5c718242e486961f2@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "두피 세럼": [
+      {
+        "title": "클로란 퀴닌 두피 안티에이징 앰플 세럼, 100ml, 1개",
+        "link": "https://link.coupang.com/a/jdZ1W7MZCS",
+        "image": "https://img5c.coupangcdn.com/image/affiliate/banner/55e99afbf8d088a4249859f3859df011@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "리즈아라": [
+      {
+        "title": "리즈아라 단 1회 사용 채취 42% 개선 퓨어 그린 카밍 등드름 퍼퓸 바디워시, 1개, 1.03L",
+        "link": "https://link.coupang.com/a/jdZ4VVapH2",
+        "image": "https://image6.coupangcdn.com/image/affiliate/banner/8f51f4baee380a672cffa40a74b95d28@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "리페어릭 5중 피부장벽 보습 퍼퓸 바디워시 피오니쉘": [
+      {
+        "title": "리페어릭 5중 피부장벽 보습 퍼퓸 바디워시 피오니쉘, 1개, 1L",
+        "link": "https://link.coupang.com/a/jdZ8S6CpC8",
+        "image": "https://img5c.coupangcdn.com/image/affiliate/banner/c900bd19757245efc265f60e7e260ef7@2x.jpg",
         "imageWidth": 120,
         "imageHeight": 240
       }
