@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "notice": "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "items": {
     "대파": [
@@ -2762,6 +2762,70 @@
         "title": "리페어릭 5중 피부장벽 보습 퍼퓸 바디워시 피오니쉘, 1개, 1L",
         "link": "https://link.coupang.com/a/jdZ8S6CpC8",
         "image": "https://img5c.coupangcdn.com/image/affiliate/banner/c900bd19757245efc265f60e7e260ef7@2x.jpg",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "짜파게티": [
+      {
+        "title": "[파이브온] 농심 짜파게티 봉지라면 멀티팩 5입 x 2봉",
+        "image": "https://image3.coupangcdn.com/image/affiliate/banner/286c4267cd37294f40a7867c025e4d46@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAgPaAlnE",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "짜파게티 더 블랙 116g, 4개",
+        "image": "https://image9.coupangcdn.com/image/affiliate/banner/e826f61d10b5f124e5f65423469b3e96@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAhBisxY4",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "양면테이프": [
+      {
+        "title": "쓰리엠 다용도 스펀지 폼 양면 테이프 화이트 25mm x 4m, 1개",
+        "image": "https://img2a.coupangcdn.com/image/affiliate/banner/28b96e6a162df0e2900c7f25e912e2be@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAj8w8f0u",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "쿠말 초강력 자국없는 메쉬 양면테이프 3cm x 5m, 3개",
+        "image": "https://image12.coupangcdn.com/image/affiliate/banner/3694b42de4beda03b82106bc01a8e7f3@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAk4VCX0v",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "잔머리 고정 카라": [
+      {
+        "title": "오디드 아티스트 잔머리 고정 카라 8ml, 투명, 1개",
+        "image": "https://img1c.coupangcdn.com/image/affiliate/banner/266769f153fdda090452489e2b2c4dde@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAq6625wy",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "밀크바오밥 잔머리 헤어 픽서 마스카라 10ml, 1개",
+        "image": "https://image4.coupangcdn.com/image/affiliate/banner/402f9f956a0b116a572d3406e6cbc50d@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAtk6wonY",
+        "imageWidth": 120,
+        "imageHeight": 240
+      }
+    ],
+    "뮤드": [
+      {
+        "title": "뮤드 볼륨 업 스키니 마스카라, 01 웜블랙, 1개",
+        "image": "https://img4c.coupangcdn.com/image/affiliate/banner/dc00b78a9d0d292038f0dd18b3c66452@2x.jpg",
+        "link": "https://link.coupang.com/a/jjAnVN2HjU",
+        "imageWidth": 120,
+        "imageHeight": 240
+      },
+      {
+        "title": "뮤드 엔젤 허그 글레이즈 3.1g, 1개, 104 모브 스모크",
+        "image": "https://img3c.coupangcdn.com/image/affiliate/banner/37236eb2e8b80b084fb931c2a293c4e2@2x.jpg",
+        "link": "https://link.coupang.com/a/jjApoI951o",
         "imageWidth": 120,
         "imageHeight": 240
       }
